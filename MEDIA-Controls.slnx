@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MEDIA-Controls/MEDIA-Controls.vcxproj" Id="e8bed081-a6c8-4ebe-b26b-59376b1f1ebc" />
+</Solution>
